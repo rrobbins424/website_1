@@ -1,0 +1,15 @@
+---
+title: "Main Page"
+author: "Reece Robbins"
+date: "11/25/25"
+
+---
+
+# Title
+
+These are words
+
+```{python}
+print("hello world")
+
+```
